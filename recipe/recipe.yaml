@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: abtem
-  version: "1.0.11"
+  version: "1.0.12"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/abtem-${{ version }}.tar.gz
-  sha256: 5c231bb7c050b64d5ec6341a6678bf2becaef55dd74c34a8d8d29abd2ab7f99a
+  sha256: 4706e7a35484f89fa91ba0303a35d4ca43843f0f5656f16b10d7e405705e5904
 
 build:
   number: 0
